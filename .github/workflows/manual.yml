@@ -8,9 +8,9 @@ jobs:
       - name: Trigger SedStart test run
         uses: sedinqa/sedstart@v1
         with:
-          api_key: 9ff111b5-9ac7-4f69-9145-3db8e6a26a5d
-          project_id: 577
-          test_id: 4722
-          profile_id: 969
+          api_key: 2cf4dabc-cc99-4b3a-929e-5ec6cafbca5b
+          project_id: 583
+          test_id: 4746
+          profile_id: 976
           browser: chrome
           headless: false
